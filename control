@@ -1,0 +1,9 @@
+Package: com.aboutversion.tweak
+Name: AboutVersion
+Version: 1.0
+Architecture: iphoneos-arm64
+Description: Shows iOS 26.0 in Settings > General > About (display only).
+Maintainer: local
+Author: local
+Section: Tweaks
+Depends: mobilesubstrate, firmware (>= 15.0)
